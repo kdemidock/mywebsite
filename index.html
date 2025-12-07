@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Кирило Демидок — Портфоліо</title>
+<style>
+  :root{--bg:#ffffff;--card:#f7f7f9;--accent:#1f4e79;--muted:#555;}
+  body{font-family: "Segoe UI", Roboto, Arial, sans-serif; background:var(--bg); color:#111; margin:0; line-height:1.5;}
+  header{background:linear-gradient(90deg,#f0f4f7,#ffffff);border-bottom:1px solid #e3e7ea;padding:22px 28px;display:flex;align-items:center;justify-content:space-between;}
+  .brand{font-weight:700;color:var(--accent);font-size:20px;}
+  nav a{margin-left:14px;color:var(--accent);text-decoration:none;font-weight:600;}
+  main{max-width:980px;margin:28px auto;padding:0 20px;}
+  .card{background:var(--card);border-radius:10px;padding:20px;margin-bottom:18px;box-shadow:0 6px 18px rgba(31,78,121,0.05);}
+  h1,h2,h3{color:var(--accent);margin:0 0 10px 0;}
+  h2{font-size:20px;}
+  .muted{color:var(--muted);font-size:14px;}
+  .row{display:flex;gap:18px;flex-wrap:wrap;}
+  .col{flex:1 1 280px;min-width:220px;}
+  .info-block{margin-bottom:12px;}
+  .label{font-weight:700;color:#333;font-size:14px;}
+  .value{color:#222;font-size:15px;}
+  /* Resume layout */
+  .resume-grid{display:grid;grid-template-columns:1fr 2fr;gap:18px;}
+  .skills{display:flex;flex-wrap:wrap;gap:8px;}
+  .skill{background:#fff;border:1px solid #e6eef6;padding:6px 10px;border-radius:6px;font-weight:600;color:var(--accent);font-size:13px;}
+  /* Tables for threats */
+  table{width:100%;border-collapse:collapse;margin-top:8px;}
+  th,td{padding:10px;border:1px solid #e6edf3;text-align:left;}
+  th{background:#eef6fb;color:var(--accent);font-weight:700;}
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  footer{padding:18px 28px;text-align:center;color:#666;font-size:13px;border-top:1px solid #eee;}
+  /* Print-friendly narrow */
+  @media (max-width:700px){
+    header{padding:12px;}
+    .resume-grid{grid-template-columns:1fr;}
+    nav a{display:inline-block;margin:6px 6px 0 0;}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Кирило Демидок</div>
+  <nav>
+    <a href="#resume">Резюме</a>
+    <a href="#economy">Економічна безпека</a>
+    <a href="#threats">Загрози та протидія</a>
+  </nav>
+</header>
+
+<main>
+  <!-- Resume -->
+  <section id="resume" class="card" aria-labelledby="res-h">
+    <h1 id="res-h">Резюме</h1>
+    <p class="muted">Контактні дані та коротка інформація</p>
+    <div class="row" style="align-items:center;margin-top:12px;">
+      <div class="col">
+        <div class="info-block"><div class="label">Ім'я</div><div class="value">Кирило Демидок</div></div>
+        <div class="info-block"><div class="label">Електронна пошта</div><div class="value">kdemidock@gmail.com</div></div>
+        <div class="info-block"><div class="label">Телефон</div><div class="value">+380 66 198 9183</div></div>
+        <div class="info-block"><div class="label">Дата народження</div><div class="value">29 червня 2008</div></div>
+        <div class="info-block"><div class="label">Місце</div><div class="value">Чернігів, Україна</div></div>
+      </div>
+
+      <div class="col">
+        <div class="label">Професійний профіль</div>
+        <div class="value" style="margin-bottom:10px;">
+          Молодий спеціаліст у сфері фітнесу та спорту з досвідом роботи інструктором тренажерного залу. Маю навички підбору програм тренувань, харчового супроводу, запобігання травмам та мотивації клієнтів. Відповідальний, організований, орієнтований на результат.
+        </div>
+
+        <div class="label">Освіта</div>
+        <div class="value" style="margin-bottom:8px;">
+          <strong>Загальна середня освіта</strong><br/>
+          Ліцей №1, м. Чернігів (01.09.2014 – 30.06.2025). <br/>
+        </div>
+
+        <div class="label">Кваліфікація</div>
+        <div class="value" style="margin-bottom:8px;">
+          Сертифікований інструктор тренажерного залу (EQF level 3) — Ukraine Fitness Association.
+        </div>
+      </div>
+    </div>
+
+    <hr style="border:none;border-top:1px solid #e9eef4;margin:14px 0;" />
+
+    <div class="resume-grid">
+      <div>
+        <div class="label">Досвід роботи</div>
+        <div class="value" style="margin-top:8px;">
+          <strong>Інструктор тренажерного залу</strong><br/>
+          8 червня 2023 — теперішній час<br/>
+          Основні обов'язки: розробка індивідуальних програм тренувань, рекомендації щодо харчування, контроль техніки виконання, профілактика травм, відстеження прогресу клієнтів.
+        </div>
+
+        <div style="margin-top:10px;">
+          <strong>Стажування / короткі проекти</strong><br/>
+          Практична робота в організаціях: Chernihiv Lyceum №1, консалтингова організація UkrFit (квітень — серпень 2023). 
+        </div>
+      </div>
+
+      <div>
+        <div class="label">Навички</div>
+        <div class="skills" style="margin-top:8px;">
+          <div class="skill">Планування тренувань</div>
+          <div class="skill">Харчовий супровід</div>
+          <div class="skill">Профілактика травм</div>
+          <div class="skill">Комунікація</div>
+          <div class="skill">Відстеження прогресу</div>
+        </div>
+
+        <div style="margin-top:12px;">
+          <div class="label">Мови</div>
+          <div class="value">Українська (рідна), Англійська (B2–C1), Російська (C1)</div>
+        </div>
+
+        <div style="margin-top:12px;">
+          <div class="label">Досягнення</div>
+          <div class="value">Золота медаль; 3‑є місце у шкільних змаганнях з баскетболу; участь у волонтерських акціях (посадка дерев, допомога постраждалим під окупацією).</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Economic security -->
+  <section id="economy" class="card" aria-labelledby="eco-h">
+    <h2 id="eco-h">Економічна безпека — Латвія (коротко)</h2>
+    <p class="muted">Стисла оцінка на основі наданих даних та міжнародних джерел</p>
+
+    <div style="margin-top:12px;">
+      <!-- 5-7 sentences summary -->
+      <p>
+        За результатами аналізу, економічна безпека Латвії демонструє помірну стійкість, але водночас є вразливою до зовнішніх шоків. Економічне зростання у країні зазвичай коливається, проте ВВП продовжує відновлюватися після глобальних потрясінь. Рівень інфляції у Латвії значно скоротився після пікових значень 2022–2023 років. Державний борг лишається на відносно помірному рівні порівняно з багатьма країнами ЄС. Прямі іноземні інвестиції коливаються й іноді є нестійкими, що впливає на інвестиційний клімат. Торгівля та інтеграція в європейські ланцюги постачань — ключовий фактор стійкості, але водночас створює залежності від зовнішніх ринків. Короткострокові ризики — геополітична нестабільність регіону та енергетична залежність у періоди криз.
+    </p>
+
+    <div class="muted" style="margin-top:8px;">Джерела та підстави: World Bank (індикатори ВВП, інфляція, FDI), офіційні огляди ЄС та статистичні дані.</div>
+  </section>
+
+  <!-- Threats and countermeasures -->
+  <section id="threats" class="card" aria-labelledby="thr-h">
+    <h2 id="thr-h">Загрози та методи протидії</h2>
+    <p class="muted">П'ять ключових загроз та п'ять методів протидії</p>
+
+    <div class="two-col" style="margin-top:12px;">
+      <div class="card" style="padding:14px;">
+        <h3>5 основних загроз</h3>
+        <table aria-label="Загрози">
+          <thead><tr><th>№</th><th>Загроза</th><th>Короткий опис</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>Геополітична нестабільність</td><td>Ескалація конфліктів у регіоні впливає на енергетику та інвестиції.</td></tr>
+            <tr><td>2</td><td>Енергетична залежність</td><td>Імпорт енергоносіїв створює вразливість у періоди дефіциту.</td></tr>
+            <tr><td>3</td><td>Корупція та слабкі інститути</td><td>Підривають довіру інвесторів та ефективність державних витрат.</td></tr>
+            <tr><td>4</td><td>Економічна кон'юнктурна вразливість</td><td>Різкі коливання попиту на експортні товари і послуги.</td></tr>
+            <tr><td>5</td><td>Демографічні ризики / трудова міграція</td><td>Відтік робочої сили ускладнює довгострокове зростання.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card" style="padding:14px;">
+        <h3>5 методів протидії</h3>
+        <table aria-label="Протидія">
+          <thead><tr><th>№</th><th>Заходи</th><th>Короткий опис</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>Диверсифікація енергопостачання</td><td>Розвиток відновлювальних джерел та інфраструктури для зменшення залежності.</td></tr>
+            <tr><td>2</td><td>Посилення інституцій</td><td>Реформи для підвищення прозорості, боротьба з корупцією.</td></tr>
+            <tr><td>3</td><td>Підтримка інвестицій</td><td>Політика залучення стійких прямих іноземних інвестицій і розвиток стартап-екосистеми.</td></tr>
+            <tr><td>4</td><td>Підтримка людського капіталу</td><td>Освітні програми та заходи для запобігання відтоку кадрів.</td></tr>
+            <tr><td>5</td><td>Фіскальна та макропруденційна стійкість</td><td>Помірна бюджетна політика та резерви для протидії шокам.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  Підготовлено автоматизованим генератором. Контакт: kdemidock@gmail.com
+</footer>
+</body>
+</html>
